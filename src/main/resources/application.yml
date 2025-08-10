@@ -1,0 +1,7 @@
+spring:
+  main:
+    allow-circular-references: true
+---       
+#  config:
+#    import: database-queries.yml
+
